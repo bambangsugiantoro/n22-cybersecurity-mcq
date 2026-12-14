@@ -7,8 +7,9 @@ authors:
     given-names: Bambang
     email: bambang.sugiantoro@uin-suka.ac.id
     affiliation: "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"
-  - family-names: Hafizuddin
-    given-names: Faiz Akhmad
-    affiliation: "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"
+    - family-names: Solekhudin
+    given-names: Imam
+    email: imams@ugm.ac.id
+    affiliation: "Department of Mathematics, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada, Yogyakarta, Indonesia"
 license: MIT
 date-released: 2026-11-16
