@@ -1,6 +1,6 @@
 # N22 - Do cybersecurity multiple-choice benchmarks measure knowledge?
 
-Replication package for: B. Sugiantoro and F. A. Hafizuddin, "Do Cybersecurity Multiple-Choice Benchmarks Measure Knowledge? Option-Order, Question-Free and Canonical-Order Checks on CyberMetric and SecQA" (submitted to JOIV).
+Replication package for: B. Sugiantoro and I. Solekhudin, "Do Cybersecurity Multiple-Choice Benchmarks Measure Knowledge? Option-Order, Question-Free and Canonical-Order Checks on CyberMetric and SecQA" (manuscript in preparation).
 
 ## Contents
 - `code/n22_eval.py` - scoring (zero-shot chat template, next-token log-probability over A-D; rotations R0-R3, question-free Q0, canonical-order likelihood C).
