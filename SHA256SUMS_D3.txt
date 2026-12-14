@@ -1,0 +1,15 @@
+8c46978fc3d2946ed52f7750912d89809e1f9f5079dd2927466a7ba32aa9fc5f  ./code/n22_d3_analyze.py
+b4b3ff1f56c5f190d7545fe7694431b178336f0c35ef1f6684a7b770a54c2325  ./code/n22_post3.py
+30817c4a31190134401dc75c2461dec70e87d7316cf11409bee69cb73eb0ea43  ./code/n22_post3_cpu.py
+5fc72ed4c4f3518350b5629a02f901da8c1ef55edd9f704f72eedb9dd711106d  ./code/run_post3.sbatch
+c385799c9bb7359feda79fc10d9cc1ea4a080560c3de4249327cbf4c2f847849  ./code/run_post3_cpu.sbatch
+7c8672ee16d23907f7e704630efb4e06e2444148b2ac62aefffc76b8607f0de8  ./protocol/addendum_D3_N22.md
+44b3106f0e8526687a212efa16f96c87f3a9ff6753a26536851b3e1ca45271c0  ./protocol/registration_hashes_D3.txt
+752f3fbce06b2c6c14811316e5a6aeebebdcb63180727871657eab61e1c0b9c3  ./results/d3/OLMo-2-1124-7B-Instruct.json
+9729f1ac57c0bf186ccc2238d308ce250be15e27bbb074e33db593e6be4a4760  ./results/d3/Phi-3.5-mini-instruct.json
+1af13dff3b5eb3093efcc9eb15da5a7e6d72d4710ae9491bcd78a41e8b1c93a4  ./results/d3/Qwen2.5-14B-Instruct.json
+c373967d362f22f5f2f3b8569cf5486af3d9ca644b7fcc5e117c5b24d027056a  ./results/d3/Qwen2.5-7B-Instruct.json
+1b264b71446d36f6398ff90852766883e3bc9a11da79e01a9e3e74db1202188d  ./results/d3/README_D3.md
+0b25053977b5ea2ce5d0a146684fb5fd4ceb089f9204cd3b818149317a908448  ./results/d3/d3_output.txt
+03ded0adfd605ad36525d9a1d9563998e1a17a576efebcffb10286fae7139549  ./results/d3/d3_results.json
+1396d824c92f08fe60be0dba21d9aeb75630184ced9b190608764c1e5ddb962b  ./results/d3/phi-4.json
