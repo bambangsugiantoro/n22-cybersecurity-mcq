@@ -1,0 +1,8 @@
+b4b3ff1f56c5f190d7545fe7694431b178336f0c35ef1f6684a7b770a54c2325  n22_post3.py
+5fc72ed4c4f3518350b5629a02f901da8c1ef55edd9f704f72eedb9dd711106d  run_post3.sbatch
+7c8672ee16d23907f7e704630efb4e06e2444148b2ac62aefffc76b8607f0de8  addendum_D3_N22.md
+[2026-12-14 21:47:52 WIB] n22_d3_analyze.py SHA-256 f107472aa65ea96967f1ce050a9f27f51238474f6c4ba28de036830af916765d (hashed before run on post3 outputs; Addendum D3 CPU analysis)
+[2026-12-14 22:40:01 WIB] CPU fallback for D3 (GPU node fully allocated by another job): n22_post3_cpu.py SHA-256 30817c4a31190134401dc75c2461dec70e87d7316cf11409bee69cb73eb0ea43; run_post3_cpu.sbatch SHA-256 c385799c9bb7359feda79fc10d9cc1ea4a080560c3de4249327cbf4c2f847849. Differences from n22_post3.py: bf16 on CPU (AMX), question-free prompt A only. Outputs in post3cpu/. Hashed before run.
+2026-12-15T00:24:46+07:00 n22_d3_analyze.py (path post3cpu/, CPU run) SHA256 8c46978fc3d2946ed52f7750912d89809e1f9f5079dd2927466a7ba32aa9fc5f - dicatat sebelum dijalankan
+2026-12-15T03:59:50+07:00 post3cpu/d3_output.txt SHA256 0b25053977b5ea2ce5d0a146684fb5fd4ceb089f9204cd3b818149317a908448 (keluaran run D3, CPU, skrip hash 8c46978f)
+2026-12-15T03:59:50+07:00 post3cpu/d3_results.json SHA256 03ded0adfd605ad36525d9a1d9563998e1a17a576efebcffb10286fae7139549 (keluaran run D3, CPU, skrip hash 8c46978f)
